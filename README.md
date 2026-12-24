@@ -30,12 +30,9 @@ I set up **AI-powered phone answering, online ordering, booking, and review auto
 
 | Project | Description |
 |---------|-------------|
-| **[snapdragon-voice-typing](https://github.com/muchkurisrivardhan/snapdragon-voice-typing)** | Offline push-to-talk dictation for Windows on ARM (Whisper + LLM grammar pass) |
 | **[NovaShieldHUD](https://srivardhanmuchkuri.cloud/NovaShieldHUD/)** | Tactical HUD for Windows: Spotlight launcher, widgets, focus timer, world clock |
-| **[shield-lock](https://github.com/muchkurisrivardhan/shield-lock)** | S.H.I.E.L.D.-style animated unlock reveals and intruder alerts for Windows |
 | **[prompt-rewriter](https://srivardhanmuchkuri.cloud/prompt-rewriter/)** | Browser-only prompt rewriter built on official guides from Anthropic, OpenAI, Google |
 | **[gothacked-guru](https://srivardhanmuchkuri.cloud/gothacked-guru/)** | Anonymous guide for navigating Indian cyber scams |
-| **[MusicSearch](https://github.com/muchkurisrivardhan/MusicSearch)** | iOS app to search archive.org's audio library (SwiftUI, CI-built IPA) |
 
 <br/>
 
